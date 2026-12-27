@@ -31,7 +31,14 @@ h1{font:400 42px/1 "Bebas Neue",Impact,sans-serif;text-wrap:balance}.hi p{color:
 .card svg,.go svg{width:22px;height:22px;flex:none}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.two a{padding:15px 12px;border-radius:14px;text-align:center;font-weight:600;background:#0a1229d9;box-shadow:inset 0 0 0 1px #7fa8ff4d}
 footer{text-align:center;color:#a5b6e2;font-size:14px;margin-top:30px}
-.hi,.go,.card,h2,.two{animation:up .6s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0)*55ms)}
+.co{position:relative;display:block;margin:26px -18px 0;height:min(118vw,600px);overflow:hidden;-webkit-mask-image:linear-gradient(#0000,#000 16%,#000 84%,#0000);mask-image:linear-gradient(#0000,#000 16%,#000 84%,#0000)}
+.co img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;animation:zo 18s ease-in-out infinite alternate;-webkit-mask-image:linear-gradient(90deg,#0000,#000 14%,#000 86%,#0000);mask-image:linear-gradient(90deg,#0000,#000 14%,#000 86%,#0000)}
+.co::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 45%,#03060fd9 78%,#03060f 96%)}
+.co span{position:absolute;z-index:1;left:18px;right:18px;bottom:11.5%;text-align:center;color:#c9d5f7}.co b{display:block;font:400 50px/1 "Bebas Neue",Impact,sans-serif;color:#fff;margin-bottom:6px}
+.co em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-weight:600;color:#fff;margin-top:12px;padding:11px 20px;border-radius:99px;background:#ffffff1a;box-shadow:inset 0 0 0 1px #ffffff4d}.co em svg{width:18px;height:18px}
+.co+h2{margin-top:4px}@keyframes zo{to{transform:scale(1.07)}}
+.one{display:block;padding:15px 12px;border-radius:14px;text-align:center;font-weight:600;background:#0a1229d9;box-shadow:inset 0 0 0 1px #8fb0ff33}
+.hi,.go,.card,h2,.one{animation:up .6s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i,0)*55ms)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 <canvas id="bg" aria-hidden="true"></canvas>
@@ -44,13 +51,14 @@ footer{text-align:center;color:#a5b6e2;font-size:14px;margin-top:30px}
 <a class="card" data-h="kalkulatori"><img alt="" width="76" height="76" src="key.webp"><span><b data-sq="Gjej kaloritë e tua">Find your calories</b><span data-sq="Sa të hash për qëllimin tënd">How much to eat for your goal</span></span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="card" data-h="veshtiresite"><img alt="" width="76" height="76" src="q.webp"><span><b data-sq="Gjej çfarë të pengon">Find your struggles</b><span data-sq="Një kuiz i shkurtër për ku ngec">A short quiz on what stops you</span></span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="card" data-h="sfida"><img alt="" width="76" height="76" src="seven.webp"><span><b data-sq="Sfida 7 ditore">7 day challenge</b><span data-sq="Një detyrë e vogël në ditë">One small task a day</span></span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="co" href="https://www.instagram.com/tomasfrasheri/"><img src="tomas.webp" alt="Tomas Frashëri" loading="lazy" width="1080" height="1242"><span><b>Tomas Frashëri</b><i style="font-style:normal" data-sq="Trajneri yt, nga dita e parë deri te rezultati">Your coach, from day one to the result</i><br><em><i style="font-style:normal" data-sq="Njih trajnerin">Meet the coach</i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></span></a>
 <h2 data-sq="Shiko OMNIX">See OMNIX</h2>
 <a class="card" data-h="transformations"><img alt="" width="76" height="76" src="bars.webp"><span><b data-sq="Transformimet e klientëve">Client transformations</b><span data-sq="Foto para dhe pas">Before and after photos</span></span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="card" data-h="hero"><img alt="" width="76" height="76" src="dumb.webp"><span><b data-sq="Faqja e OMNIX">The OMNIX website</b><span>omnixfit.com</span></span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <h2 data-sq="Je klient i OMNIX?">Already a client?</h2>
 <a class="card" href="https://app.omnixfit.com"><img alt="" width="76" height="76" src="phone.webp"><span><b data-sq="Hap aplikacionin OMNIX">Open the OMNIX app</b><span data-sq="Hera e parë? Aktivizoje llogarinë nga emaili i ftesës.">First time? Activate your account from the invite email.</span></span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <h2 data-sq="Ke një pyetje?">Got a question?</h2>
-<div class="two"><a href="https://ig.me/m/omnix_fit" data-sq="Na shkruaj">Message us</a><a href="https://www.instagram.com/tomasfrasheri/" data-sq="Njih trajnerin">Meet the coach</a></div>
+<a class="one" href="https://ig.me/m/omnix_fit" data-sq="Na shkruaj">Message us</a>
 <footer>OMNIX Coaching, Tirana</footer>
 </main>
 <script>{const $=q=>[...document.querySelectorAll(q)];
@@ -61,7 +69,7 @@ for(const k of['en','sq'])document.getElementById(k).setAttribute('aria-pressed'
 for(const k of['en','sq'])document.getElementById(k).addEventListener('click',()=>set(k));
 let l='en';try{l=localStorage.getItem('omnix-lang')||(/^sq/.test(navigator.language)?'sq':'en')}catch{}set(l)}
 
-{document.querySelectorAll('.hi,.go,.card,h2,.two').forEach((e,i)=>e.style.setProperty('--i',i));
+{document.querySelectorAll('.hi,.go,.card,h2,.one').forEach((e,i)=>e.style.setProperty('--i',i));
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches,x=document.getElementById('x');
 if(!still)addEventListener('pointermove',e=>{x.style.setProperty('--b',(e.clientX/innerWidth-.5)*22+'deg');x.style.setProperty('--a',(.35-e.clientY/innerHeight)*16+'deg')},{passive:true});
 const c=document.getElementById('bg'),g=c.getContext('webgl',{antialias:false,alpha:false,powerPreference:'low-power'});
